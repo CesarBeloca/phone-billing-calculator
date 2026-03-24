@@ -51,7 +51,6 @@ class TelephoneBillCalculatorTest {
         assertThat(result).isEqualByComparingTo("0.00");
     }
 
-    // Multiple calls – promotional rule applies
     @Test
     void testPromotionSingleMostFrequent() {
         String log = "420774567453,13-01-2020 08:00:00,13-01-2020 08:01:00\n" +
